@@ -1,5 +1,5 @@
 # Step 00 notes
-
+Done when i passed all 7 checks and documented them here.
 ## Tool versions (checked 2026-12-22)
 
 | Tool | Version | OK? |
@@ -23,6 +23,6 @@
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned:I have learned to read typescript, sql, call apis and terminal commands.
+- What was hard, and how I got past it: Yes typescript was tough
+- What I will learn next on my own: read typescript less and start step
