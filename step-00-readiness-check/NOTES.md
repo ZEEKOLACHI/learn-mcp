@@ -1,5 +1,9 @@
 # Step 00 notes
+<<<<<<< HEAD
 Done when i passed all 7 checks and documented them here.
+=======
+Done When I passed all 7 checks and documented them here.
+>>>>>>> parent of 0f873fa (complete step 0 checks)
 ## Tool versions (checked 2026-12-22)
 
 | Tool | Version | OK? |
@@ -23,6 +27,12 @@ Done when i passed all 7 checks and documented them here.
 
 ## Reflection
 
+<<<<<<< HEAD
 - What I learned:I have learned to read typescript, sql, call apis and terminal commands.
 - What was hard, and how I got past it: Yes typescript was tough
 - What I will learn next on my own: read typescript less and start step
+=======
+- What I learned: I have learned typescript, call apis and terminal commands.
+- What was hard, and how I got past it: yes, typscript and sql was tough due to first time read the code
+- What I will learn next on my own: Read typescript lessons and start step
+>>>>>>> parent of 0f873fa (complete step 0 checks)
