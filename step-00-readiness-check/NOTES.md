@@ -13,13 +13,13 @@ Done when i passed all 7 checks and documented them here.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Not yet | |
-| 2. The terminal | Not yet | |
-| 3. Reading TypeScript | Not yet | |
-| 4. HTTP, JSON and APIs | Not yet | |
-| 5. SQL basics | Not yet | |
-| 6. Keeping secrets safe | Not yet | |
-| 7. Working with Claude in a Claude project | Not yet | |
+| 1. Git and GitHub | Yes | |
+| 2. The terminal | Yes | |
+| 3. Reading TypeScript | Yes | |
+| 4. HTTP, JSON and APIs | Yes | |
+| 5. SQL basics | Yes | |
+| 6. Keeping secrets safe | Yes | |
+| 7. Working with Claude in a Claude project | Yes | |
 
 ## Reflection
 
