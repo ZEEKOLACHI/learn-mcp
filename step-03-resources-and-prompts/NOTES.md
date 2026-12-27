@@ -64,4 +64,4 @@ Practice: 1 D, 2 A, 3 B, 4 D, 5 B, 6 D, 7 B, 8 C, 9 C, 10 C, 11 C, 12 D, 13 A, 1
 
 - What I learned: I learned a lot: creating tools, connecting resources and prompts, and summarizing the notes I write.
 - What was hard, and how I got past it: There was no hard part in step 3.
-- What I will learn next on my own:
+- What I will learn next on my own: How sign-in protects each user's notes, because step 4 is about auth. I will also practise when to use a tool, a resource or a prompt, because the features I added and deployed today are so helpful. And I will learn how to test my server like a real app, because today I checked the live server's features, and I want to read more about the MCP Inspector.
