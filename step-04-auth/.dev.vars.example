@@ -1,0 +1,6 @@
+# Copy this file to .dev.vars and put real values there. This sample is safe to
+# save to GitHub. The real .dev.vars is not: never commit, paste or screenshot it.
+BETTER_AUTH_SECRET=replace-with-a-long-random-value
+# Optional on your computer. Leave these two out and the Google button stays hidden.
+# GOOGLE_CLIENT_ID=the-client-id-from-google
+# GOOGLE_CLIENT_SECRET=the-client-secret-from-google
