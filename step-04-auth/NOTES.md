@@ -29,5 +29,5 @@ Practice:
 ## Reflection
 
 - What I learned: I have completed step 04. I have learned how to create auth with different types, like email and password, and through a Google account.
-- What was hard, and how I got past it: There were a few hard things, like the terminal code and creating accounts well.
+- What was hard, and how I got past it: There were a few hard things, like the terminal code and creating accounts well. The Claude agent helped me complete all the hard parts. I also read each line carefully and got an idea of how to fix things from my side.
 - What I will learn next on my own: I will read the whole step through the agent, in an easier way, to understand it clearly.
